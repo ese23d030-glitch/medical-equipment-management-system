@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Device List</title>
+</head>
+<body>
+    <h2>Equipment List</h2>
+    <table border="1">
+        <tr>
+            <th>Device No.</th>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Status</th>
+        </tr>
+        {% for item in devices %}
+        <tr>
+            <td>{{ item.device_no }}</td>
+            <td>{{ item.device_name }}</td>
+            <td>{{ item.device_category }}</td>
+            <td>{{ item.status }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="/">Back to Home</a>
+</body>
+</html>
