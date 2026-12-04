@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Maintenance Record</title>
+</head>
+<body>
+    <h2>Maintenance Record</h2>
+    <table border="1">
+        <tr>
+            <th>Record ID</th>
+            <th>Device No.</th>
+            <th>Maintain Type</th>
+            <th>Operator</th>
+            <th>Conclusion</th>
+        </tr>
+        {% for item in records %}
+        <tr>
+            <td>{{ item.record_id }}</td>
+            <td>{{ item.device_no }}</td>
+            <td>{{ item.maintain_type }}</td>
+            <td>{{ item.operator }}</td>
+            <td>{{ item.conclusion }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="/">Back to Home</a>
+</body>
+</html>
