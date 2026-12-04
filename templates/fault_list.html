@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fault Record</title>
+</head>
+<body>
+    <h2>Fault Record</h2>
+    <table border="1">
+        <tr>
+            <th>Fault No.</th>
+            <th>Device No.</th>
+            <th>Reporter</th>
+            <th>Description</th>
+            <th>Status</th>
+        </tr>
+        {% for item in faults %}
+        <tr>
+            <td>{{ item.fault_no }}</td>
+            <td>{{ item.device_no }}</td>
+            <td>{{ item.reporter }}</td>
+            <td>{{ item.fault_desc }}</td>
+            <td>{{ item.status }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="/">Back to Home</a>
+</body>
+</html>
